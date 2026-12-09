@@ -202,7 +202,7 @@ async def help_command(update: Update, context: ContextTypes.DEFAULT_TYPE) -> No
         return
 
     text = (
-        "## 🧭 Command Guide\n\n"
+        f"## 🧭 {BOT_NAME} — Command Guide\n\n"
         "### 🏏 Cricket Player Face ID\n"
         "- `/player` — Upload a photo to identify an Indian cricket player\n"
         "- `/players` — List trained cricket players and classifier info\n\n"
@@ -623,7 +623,7 @@ async def stats_command(update: Update, context: ContextTypes.DEFAULT_TYPE) -> N
 
     stats = get_user_stats(user_id)
     text = (
-        "📊 *Your Assistant Stats*\n\n"
+        f"## 📊 {BOT_NAME} — Your Stats\n\n"
         f"• Open tasks: *{stats['open_todos']}* (Completed: {stats['done_todos']})\n"
         f"• Active reminders: *{stats['pending_reminders']}*\n"
         f"• Saved notes: *{stats['notes']}*\n"
@@ -900,16 +900,15 @@ async def about_command(update: Update, context: ContextTypes.DEFAULT_TYPE) -> N
         return
 
     text = (
-        f"ℹ️ *About {BOT_NAME}*\n\n"
-        "A personal AI assistant and Python learning bot on Telegram. "
-        "It answers general knowledge and Python questions with conversation context, "
-        "manages to-dos, reminders, and quick notes, summarizes text, evaluates "
-        "calculations, generates code, and runs practice quizzes.\n\n"
-        f"*Configured model:* `{get_model_name()}`\n"
-        "*Built with:* Python, python-telegram-bot, Google Gemini API, and SQLite\n\n"
-        "AI requests are processed by the Gemini API. "
-        "Your tasks, notes, reminders, and recent conversation context are stored "
-        "in SQLite and can be cleared anytime with /reset."
+        f"## ℹ️ About {BOT_NAME}\n\n"
+        f"**{BOT_NAME}** is an all-in-one Telegram AI bot combining:\n"
+        "- **Personal AI Assistant:** General knowledge Q&A with conversation context, to-dos, reminders, quick notes, summaries, and calculator\n"
+        "- **Cricket Player Face ID:** OpenCV face detection, SFace deep embeddings, ML classification, and Gemini AI analytics\n"
+        "- **Python Tutor & File Analyzer:** Explanations, code generation, quizzes, and `.docx`/`.xlsx`/`.pptx`/`.pdf`/code analysis\n\n"
+        f"**Configured model:** `{get_model_name()}`\n"
+        "**Built with:** Python, python-telegram-bot, Google Gemini API, OpenCV, scikit-learn, and SQLite\n\n"
+        "> 🔒 _AI requests are processed by the Gemini API. Your tasks, notes, reminders, "
+        "and recent conversation context are stored in SQLite and can be cleared anytime with `/reset`._"
     )
     await send_long_message(message, text, about_inline_keyboard())
 
