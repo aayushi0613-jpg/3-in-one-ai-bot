@@ -133,12 +133,17 @@ python-learning-bot/
 
 ---
 
-## Local Setup & Running
+## Running from Source Code (Local Setup)
 
-1. **Open the project folder:**
+### Running an Open-Source Project Locally
+Clone the repository from GitHub using Git, install its dependencies, configure your environment variables, and run the bot on your local machine:
+
+1. **Clone the repository and enter the project folder:**
    ```bash
-   cd /home/aayushi/Downloads/py/python-learning-bot
+   git clone https://github.com/aayushi0613-jpg/3-in-one-ai-bot.git
+   cd 3-in-one-ai-bot
    ```
+   *(Or via SSH: `git clone git@github.com:aayushi0613-jpg/3-in-one-ai-bot.git && cd 3-in-one-ai-bot`)*
 
 2. **Create a virtual environment and install dependencies:**
    ```bash
@@ -146,16 +151,17 @@ python-learning-bot/
    source .venv/bin/activate
    pip install -r requirements.txt
    ```
+   > On Windows (PowerShell): `.venv\Scripts\Activate.ps1`  
    > If `python3 -m venv` creates a virtual environment without `pip`/`ensurepip` (common on minimal Ubuntu/Debian setups), install with system `pip`:
    > ```bash
    > /usr/bin/pip --python .venv/bin/python install -r requirements.txt
    > ```
 
-3. **Create `.env` from `.env.example` in the project root:**
+3. **Configure the environment (`.env` from `.env.example`):**
    ```bash
    cp .env.example .env
    ```
-   Then edit `.env` and fill in your real credentials:
+   Open `.env` and fill in your own credentials:
    ```dotenv
    TELEGRAM_BOT_TOKEN=your_telegram_bot_token
    GEMINI_API_KEY=your_gemini_api_key
@@ -166,7 +172,8 @@ python-learning-bot/
    ```
    `ADMIN_ID` must be your numeric Telegram user ID (used to authorize runtime model switching in `/model`).
 
-4. **(Optional) Download OpenCV Zoo ONNX models if `models/pretrained/` is empty:**
+4. **(Optional) Verify OpenCV Zoo ONNX models:**
+   The pretrained ONNX models and `models/player_classifier.joblib` are already included in the repository. If `models/pretrained/` is missing:
    ```bash
    mkdir -p models/pretrained
    curl -fL -o models/pretrained/face_detection_yunet_2023mar.onnx \
@@ -175,11 +182,11 @@ python-learning-bot/
      https://huggingface.co/opencv/face_recognition_sface/resolve/main/face_recognition_sface_2021dec.onnx
    ```
 
-5. **Start the bot:**
+5. **Run the bot locally:**
    ```bash
    .venv/bin/python bot.py
    ```
-   The SQLite database and tables are initialized automatically on startup via `init_db()`.
+   The SQLite database and tables are initialized automatically on startup via `init_db()`. Press `Ctrl+C` to stop.
 
 ---
 
