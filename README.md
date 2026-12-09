@@ -1,4 +1,17 @@
-# Python Learning, Personal AI Assistant & Cricket Player ID Bot
+<div align="center">
+  <img src="https://i.ibb.co/p6PGPVGD/file-660.jpg" alt="3-in-One AI Bot Logo" width="160" />
+
+  # 3-in-One AI Bot
+  **Python Learning Tutor · Personal AI Assistant · Cricket Player ID**
+
+  <p>
+    <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.11+" />
+    <img src="https://img.shields.io/badge/Telegram-Bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Bot" />
+    <img src="https://img.shields.io/badge/Google-Gemini%20AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini AI" />
+    <img src="https://img.shields.io/badge/OpenCV-Face%20ID-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+    <img src="https://img.shields.io/badge/scikit--learn-ML%20Classifier-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  </p>
+</div>
 
 An intelligent, multi-user Telegram chatbot built with Python, Google Gemini, OpenCV, and scikit-learn. It combines three workflows in a single interactive chat interface:
 
@@ -7,6 +20,31 @@ An intelligent, multi-user Telegram chatbot built with Python, Google Gemini, Op
 3. **Python Learning Tutor & Universal Document Analyzer** — concept explanations, Python 3 code generation, interactive quizzes, and AI analysis of Word, Excel, PowerPoint, PDF, Jupyter notebook, SQLite, archive, code, image, and audio files.
 
 The codebase is modular and lightweight so it is easy to read, test, extend, and run locally or on a Linux server.
+
+---
+
+## Screenshots
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <img src="https://i.ibb.co/HvxTdhR/file-657.jpg" alt="Bot Screenshot 1" width="320" />
+      </td>
+      <td align="center">
+        <img src="https://i.ibb.co/C32TX5wq/file-655.jpg" alt="Bot Screenshot 2" width="320" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="https://i.ibb.co/3mfjd6GV/file-661.jpg" alt="Bot Screenshot 3" width="320" />
+      </td>
+      <td align="center">
+        <img src="https://i.ibb.co/wZvYYnbN/file-662.jpg" alt="Bot Screenshot 4" width="320" />
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
 
