@@ -6,16 +6,29 @@
 # Python
 __pycache__/
 *.py[cod]
+*$py.class
+*.egg-info/
 .venv/
 venv/
+env/
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
 
-# Runtime data
+# Runtime data & logs
 database/*.db
 database/*.db-*
+*.log
 
 # Build artifacts
+build/
+dist/
 *.zip
 
-# OS files
+# IDE & OS files
+.vscode/
+.idea/
 .DS_Store
+Thumbs.db
