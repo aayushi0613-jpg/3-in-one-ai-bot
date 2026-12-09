@@ -60,6 +60,7 @@ python-learning-bot/
 ├── config.py                       # Loads and validates .env configuration
 ├── requirements.txt                # Python dependencies
 ├── .env                            # Local secrets (never committed)
+├── .env.example                    # Safe environment variable placeholders
 ├── .gitignore
 ├── README.md
 ├── handlers/
@@ -112,9 +113,13 @@ python-learning-bot/
    > /usr/bin/pip --python .venv/bin/python install -r requirements.txt
    > ```
 
-3. **Create `.env` in the project root:**
+3. **Create `.env` from `.env.example` in the project root:**
+   ```bash
+   cp .env.example .env
+   ```
+   Then edit `.env` and fill in your real credentials:
    ```dotenv
-   TELEGRAM_BOT_TOKEN=your_telegram_token
+   TELEGRAM_BOT_TOKEN=your_telegram_bot_token
    GEMINI_API_KEY=your_gemini_api_key
    GEMINI_MODEL=gemini-3.5-flash-lite
    BOT_NAME=Python Learning Assistant
